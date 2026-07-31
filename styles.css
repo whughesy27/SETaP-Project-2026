@@ -1,0 +1,110 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* UoP Purple Header */
+h1 {
+    background-color: #621360; 
+    color: white;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h2, h3 {
+    color: #621360;
+}
+
+/* Container for page content */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+    flex: 1; /* Pushes footer to the bottom */
+}
+
+/* Buttons */
+button, .btn-link {
+    background-color: #621360;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+button:hover, .btn-link:hover {
+    background-color: #4a0e49;
+}
+
+/* Input Fields */
+input[type="text"], input[type="password"], select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+    margin-right: 10px;
+    margin-bottom: 10px; /* Added slight margin for mobile spacing */
+}
+
+/* Cards for Staff Profiles & Admin Panels */
+.card {
+    background: white;
+    border-left: 5px solid #621360;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Centered and Widened Login Box */
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin: 0 auto 30px auto; 
+    display: block; 
+    max-width: 400px; 
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 0;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 14px;
+    border-top: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+/* Grid layout for the supervisor cards */
+#staff-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 equal-width columns */
+    gap: 20px; /* Adds space between the cards */
+}
+
+/* Remove bottom margin from cards inside the grid to prevent uneven spacing */
+#staff-list .card {
+    margin-bottom: 0; 
+}

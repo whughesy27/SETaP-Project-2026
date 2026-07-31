@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin & Staff Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>System Admin Dashboard</h1>
+    
+    <div class="container">
+        <a href="index.html" class="btn-link">Log Out (Return to Student View)</a>
+        <hr>
+
+        <div class="card" style="background-color: #eef;">
+            <h3>Admin Controls: Manage Supervisors</h3>
+            <label><strong>Select Staff to Edit:</strong></label>
+            <select id="staff-selector" onchange="changeStaff(this)"></select>
+            <button onclick="deleteCurrentStaff()" style="background-color: #d9534f;">Delete Selected Staff</button>
+            <br><br>
+            <input type="text" id="new-staff-name" placeholder="Enter new staff name">
+            <button onclick="addNewStaff()">Add New Staff Member</button>
+        </div>
+
+        <h2 id="welcome-msg"></h2>
+
+        <div class="card">
+            <h3>Teaching/Research Interests</h3>
+            <input type="text" id="new-interest" placeholder="Add an area of interest">
+            <button onclick="addItem('interest')">Add Interest</button>
+            <ul id="interests-list"></ul>
+        </div>
+
+        <div class="card">
+            <h3>Proposed Project Ideas</h3>
+            <input type="text" id="new-project" placeholder="Add a project idea">
+            <button onclick="addItem('project')">Add Project</button>
+            <ul id="projects-list"></ul>
+        </div>
+    </div>
+
+    <!-- Student ID Footer -->
+    <footer>
+        up2206514 - SETaP - 2026
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Directory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Supervisor Directory</h1>
+    
+    <div class="container">
+        <!-- Centered Password protected login area -->
+        <div class="login-box">
+            <label for="admin-pass"><strong>Admin / Staff Login</strong></label><br><br>
+            <input type="password" id="admin-pass" placeholder="Enter Password">
+            <button onclick="requestAccess()">Login</button>
+        </div>
+        
+        <hr>
+        
+        <h2>Available Supervisors & Projects</h2>
+        <div id="staff-list"></div>
+    </div>
+
+    <!-- Student ID Footer -->
+    <footer>
+        up2206514 - SETaP - 2026
+    </footer>
+
+    <script>
+        function requestAccess() {
+            const passInput = document.getElementById("admin-pass");
+            if (passInput.value === "password") {
+                window.location.href = "staff.html";
+            } else {
+                alert("Incorrect Password.");
+                passInput.value = ""; 
+            }
+        }
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
